@@ -75,6 +75,10 @@ Furniture presented the most significant profitability concern. Despite generati
 
 ### 3. Regional Profitability
 
+<img width="985" height="559" alt="image" src="https://github.com/user-attachments/assets/25287183-a3f8-4a21-948a-2893d49b6b2e" />
+
+
+
 Regional performance varied considerably.
 
 | Region | Sales | Profit | Profit Margin |
