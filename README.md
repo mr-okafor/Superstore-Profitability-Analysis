@@ -51,6 +51,8 @@ Profit margin is calculated as total profit divided by total sales.
 
 ### 1. Overall Business Performance
 
+![Sales and Profitability analysis Overview](images/first-overview)
+
 Between 2014 and 2017, Superstore generated:
 
 | Metric | Performance |
@@ -91,6 +93,8 @@ Central also recorded the highest average discount at 24.04%, making it an impor
 The analysis identified a relationship between higher discount levels and weaker profit margins. Average profit margins declined into negative territory at discount levels above 20%.
 
 This highlights the importance of evaluating discounts based on their contribution to profitability rather than sales volume alone.
+
+![Sales and Profitability analysis Overview](images/second-overview)
 
 ## Business Recommendations
 
